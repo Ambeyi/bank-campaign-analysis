@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 460">
+<title>Response rate rank versus subscription count rank</title>
+<rect width="620" height="460" fill="#f8fafc"/>
+<g font-family="sans-serif" font-size="15" fill="#15314a">
+<text x="45" y="32" font-weight="bold">Response rate</text>
+<text x="575" y="32" text-anchor="end" font-weight="bold">Subscriptions</text>
+<path d="M170 100 L450 420" stroke="#a3b4c5" stroke-width="2.5"/>
+<text x="158" y="105" text-anchor="end">Dec  46.73%</text>
+<text x="462" y="425">Dec  100</text>
+<path d="M170 132 L450 324" stroke="#a3b4c5" stroke-width="2.5"/>
+<text x="158" y="137" text-anchor="end">Sep  46.46%</text>
+<text x="462" y="329">Sep  269</text>
+<path d="M170 164 L450 292" stroke="#a3b4c5" stroke-width="2.5"/>
+<text x="158" y="169" text-anchor="end">Oct  43.77%</text>
+<text x="462" y="297">Oct  323</text>
+<path d="M170 196 L450 164" stroke="#a3b4c5" stroke-width="2.5"/>
+<text x="158" y="201" text-anchor="end">Apr  19.68%</text>
+<text x="462" y="169">Apr  577</text>
+<path d="M170 228 L450 228" stroke="#a3b4c5" stroke-width="2.5"/>
+<text x="158" y="233" text-anchor="end">Feb  16.65%</text>
+<text x="462" y="233">Feb  441</text>
+<path d="M170 260 L450 100" stroke="#a3b4c5" stroke-width="2.5"/>
+<text x="158" y="265" text-anchor="end">Aug  11.01%</text>
+<text x="462" y="105">Aug  688</text>
+<path d="M170 292 L450 196" stroke="#a3b4c5" stroke-width="2.5"/>
+<text x="158" y="297" text-anchor="end">Jun  10.22%</text>
+<text x="462" y="201">Jun  546</text>
+<path d="M170 324 L450 260" stroke="#a3b4c5" stroke-width="2.5"/>
+<text x="158" y="329" text-anchor="end">Nov  10.15%</text>
+<text x="462" y="265">Nov  403</text>
+<path d="M170 356 L450 388" stroke="#a3b4c5" stroke-width="2.5"/>
+<text x="158" y="361" text-anchor="end">Jan  10.12%</text>
+<text x="462" y="393">Jan  142</text>
+<path d="M170 388 L450 132" stroke="#a3b4c5" stroke-width="2.5"/>
+<text x="158" y="393" text-anchor="end">Jul  9.09%</text>
+<text x="462" y="137">Jul  627</text>
+<path d="M170 68 L450 356" stroke="#006b62" stroke-width="2.5"/>
+<text x="158" y="73" text-anchor="end">Mar  51.99%</text>
+<text x="462" y="361">Mar  248</text>
+<path d="M170 420 L450 68" stroke="#b74018" stroke-width="2.5"/>
+<text x="158" y="425" text-anchor="end">May  6.72%</text>
+<text x="462" y="73">May  925</text>
+</g></svg>
